@@ -39,3 +39,9 @@ pytest -q                                        # 15 tests
 ## Design
 
 Deterministic core, optional LLM language layer: decisions come only from rules. An LLM may later be used to explain findings, never to decide them.
+
+## GitHub Action
+
+`.github/workflows/ci.yml` runs the tests on every push and scans each pull request's diff.
+A `FAIL` verdict fails the check and the report appears in the job summary.
+To use it in another repo, copy the `shortcutcheck` job and replace `pip install -e .` with a checkout of this repo.
