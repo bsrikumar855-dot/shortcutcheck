@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shortcutcheck"
+version = "0.1.0"
+description = "Deterministic detector for shortcuts in code diffs (weakened tests, hardcoded expectations, swallowed errors)."
+requires-python = ">=3.10"
+
+[project.scripts]
+shortcutcheck = "shortcutcheck.cli:main"
+
+[tool.setuptools]
+packages = ["shortcutcheck"]
